@@ -1,0 +1,42 @@
+{
+  "username": "YOUR_GITHUB_USERNAME",
+  "portrait": "assets/neofetch-portrait.png",
+  "output": "assets/neofetch.svg",
+  "crop": [140, 40, 410, 390],
+  "motto": "EXPLORE THE UNKNOWN · BUILD REAL PRODUCTS · YOUR NAME · ",
+  "typed": "echo \"explore the unknown, ship real things\"",
+  "signature": "NAME",
+  "sections": [
+    {
+      "title": "{user}@github",
+      "fields": [
+        ["Name", "{name}"],
+        ["Role", "Junior CS Student"],
+        ["Focus", "AI Apps & Product Building"],
+        ["Created", "{created}"],
+        ["Uptime", "{uptime}"]
+      ]
+    },
+    {
+      "fields": [
+        ["Languages", "{languages}"],
+        ["IDE", "Cursor, VSCode"],
+        ["OS", "macOS"]
+      ]
+    },
+    {
+      "title": "- Projects",
+      "fields": [
+        ["Project One", "One short English line"],
+        ["Project Two", "One short English line"]
+      ]
+    },
+    {
+      "title": "- Contact",
+      "fields": [
+        ["GitHub", "github.com/{user}"],
+        ["Collab", "Open an issue to say hi"]
+      ]
+    }
+  ]
+}
